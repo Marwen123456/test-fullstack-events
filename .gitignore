@@ -1,0 +1,14 @@
+node_modules
+.pnpm-store
+.env
+.env.*
+!.env.example
+dist
+.next
+out
+.expo
+.expo-shared
+coverage
+*.log
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
